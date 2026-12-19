@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19 16:02 CST",
+  "generated_at": "2026-12-19 22:17 CST",
   "top": {
     "count": 14,
     "file": "data/top.txt"
   },
-  "total": 1492,
-  "v6_total": 80,
-  "domains_total": 908,
-  "relay_total": 9571,
+  "total": 1480,
+  "v6_total": 72,
+  "domains_total": 907,
+  "relay_total": 9646,
   "warp_total": 12,
-  "domains_screened": 26,
+  "domains_screened": 27,
   "groups": {
     "best": {
       "name": "高速优选",
@@ -31,33 +31,33 @@
     },
     "extra": {
       "name": "全国补充",
-      "count": 809,
+      "count": 806,
       "file": "data/extra.txt",
       "note": "微测 / CFYes / 麒麟 / CM / 辣椒 / 洛璃 / Mia 等源合并去重，全国口径，非单地区专测"
     },
     "sw": {
       "name": "三网专区",
-      "count": 84,
+      "count": 74,
       "file": "data/sw.txt",
       "note": "无地区标注、但带运营商实测的条目（CFYes / 麒麟 / vvHan 等），破例收录：只有运营商口径、没有地区"
     },
     "all": {
       "name": "合并总表",
-      "count": 1492,
+      "count": 1480,
       "file": "data/all.txt",
       "note": "以上各组合并去重，一份拿全"
     },
     "domains": {
       "name": "优选域名",
-      "count": 908,
+      "count": 907,
       "file": "data/domains.txt",
-      "note": "10 个域名源聚合去重，本轮解析筛除 26 个"
+      "note": "10 个域名源聚合去重，本轮解析筛除 27 个"
     },
     "relay": {
       "name": "中转IP",
-      "count": 9571,
+      "count": 9646,
       "file": "data/relay.txt",
-      "note": "非 Cloudflare 官方段的第三方中转/反代服务器（借道它们的 IP 把流量转进 CF），地区分三档：发布方实测落地（CB/Emilia/Farel/LeilaoMi/天诚 colo）、来源标注、注册地补标（NiREvil/IPDB全量，标签已注明）；本站未实测，同条目多源冲突时按口径优先级取舍；各源合并去重：CM打包 6837 / IPDB优选 119 / 天诚实测 66 / NiREvil每日池 2577 / 万物社区 388 / CB验证 74 / 千启聚合 1278 / RX扫描 347 / LeilaoMi 115 / Emilia验证 2951 / Farel扫描 1071 / 美国家宽 60 / Wwuyi 289 / IPDB全量 723（各源去重前条数）"
+      "note": "非 Cloudflare 官方段的第三方中转/反代服务器（借道它们的 IP 把流量转进 CF），地区分三档：发布方实测落地（CB/Emilia/Farel/LeilaoMi/天诚 colo）、来源标注、注册地补标（NiREvil/IPDB全量，标签已注明）；本站未实测，同条目多源冲突时按口径优先级取舍；各源合并去重：CM打包 6837 / IPDB优选 119 / 天诚实测 66 / NiREvil每日池 2574 / 万物社区 369 / CB验证 76 / 千启聚合 1352 / RX扫描 347 / LeilaoMi 112 / Emilia验证 2987 / Farel扫描 1071 / 美国家宽 60 / Wwuyi 289 / IPDB全量 723（各源去重前条数）"
     },
     "warp": {
       "name": "WARP端点",
@@ -67,28 +67,28 @@
     }
   },
   "regions": {
-    "US": 566,
-    "SG": 143,
-    "JP": 138,
-    "SW": 84,
-    "HK": 74,
-    "KR": 65,
-    "DE": 50,
-    "NL": 25,
-    "TW": 22,
-    "GB": 17,
-    "FI": 14,
-    "RU": 12,
-    "SE": 12,
-    "AU": 11,
+    "US": 568,
+    "SG": 142,
+    "JP": 139,
+    "SW": 74,
+    "HK": 72,
+    "KR": 67,
+    "DE": 48,
+    "NL": 23,
+    "TW": 23,
+    "GB": 19,
+    "ES": 11,
+    "FI": 11,
+    "PL": 11,
     "LV": 11,
-    "KZ": 11,
+    "TR": 11,
+    "IT": 11,
     "FR": 11,
     "IN": 10,
-    "PL": 10,
+    "AU": 10,
     "CZ": 10,
+    "SE": 10,
     "EE": 10,
-    "ES": 10,
     "CH": 10,
     "AT": 10,
     "DK": 10,
@@ -96,18 +96,20 @@
     "LT": 10,
     "RO": 10,
     "CA": 10,
-    "TR": 10,
-    "IT": 10,
+    "KZ": 10,
+    "RU": 10,
     "AE": 8,
     "MD": 6,
     "DO": 6,
+    "IL": 5,
     "MY": 5,
     "IE": 5,
     "IS": 5,
     "BR": 4,
     "ID": 4,
-    "IL": 4,
     "TH": 4,
+    "VN": 3,
+    "AM": 3,
     "GE": 3,
     "CY": 3,
     "CN": 2,
@@ -115,11 +117,8 @@
     "SA": 2,
     "MX": 2,
     "HU": 2,
-    "VN": 2,
-    "AM": 2,
     "CL": 2,
     "GR": 2,
-    "LU": 1,
     "PH": 1,
     "NZ": 1,
     "AZ": 1,
@@ -132,29 +131,29 @@
     "AR": 1
   },
   "regions_relay": {
-    "US": 1618,
-    "DE": 1546,
-    "NL": 1392,
-    "FI": 730,
-    "JP": 657,
-    "SG": 586,
-    "GB": 355,
-    "FR": 338,
+    "US": 1662,
+    "DE": 1547,
+    "NL": 1391,
+    "FI": 729,
+    "JP": 701,
+    "SG": 587,
+    "GB": 354,
+    "FR": 341,
     "KR": 266,
-    "LV": 234,
-    "RU": 216,
-    "PL": 165,
-    "HK": 138,
-    "CH": 120,
+    "LV": 236,
+    "RU": 213,
+    "PL": 166,
+    "HK": 133,
+    "CH": 119,
     "CA": 112,
-    "SE": 106,
-    "IN": 95,
+    "SE": 105,
+    "IN": 96,
     "EE": 93,
-    "KZ": 91,
+    "KZ": 90,
     "AU": 66,
-    "CZ": 63,
+    "CZ": 62,
     "BG": 45,
-    "ES": 45,
+    "ES": 44,
     "AT": 43,
     "TR": 43,
     "DK": 35,
@@ -164,20 +163,20 @@
     "AE": 25,
     "TW": 25,
     "BR": 19,
-    "IL": 14,
     "MY": 14,
-    "MD": 13,
-    "AM": 12,
+    "IL": 13,
     "ID": 12,
-    "IS": 11,
+    "MD": 12,
+    "AM": 11,
+    "IS": 10,
     "RS": 9,
     "GR": 8,
     "IE": 8,
     "CY": 7,
     "DO": 6,
-    "HU": 6,
     "NZ": 6,
     "TH": 6,
+    "HU": 5,
     "MX": 5,
     "VN": 5,
     "ZA": 5,
@@ -192,17 +191,16 @@
     "CL": 3,
     "GE": 3,
     "KG": 3,
+    "SA": 3,
     "SK": 3,
-    "UZ": 3,
     "AR": 2,
     "AZ": 2,
     "MU": 2,
     "NG": 2,
-    "SA": 2,
+    "UZ": 2,
     "CR": 1,
     "EG": 1,
     "PT": 1,
-    "SC": 1,
     "SY": 1,
     "TJ": 1
   },
@@ -215,7 +213,7 @@
       "lines_used": 14,
       "note": "svip-s/cloudflare_ip，单地区运营商网络实测，源站整点更新",
       "cadence": "整点更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "实测源 · 全部可用",
@@ -225,7 +223,7 @@
       "lines_used": 379,
       "note": "同上，全量可用池",
       "cadence": "整点更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "美日精选（静态整理）",
@@ -245,7 +243,7 @@
       "lines_used": 15,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "CFYes 优选",
@@ -255,7 +253,7 @@
       "lines_used": 15,
       "note": "全国源补充；2 条无地区标注已剔除；另 15 条无地区但带运营商实测，收进三网专区",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "麒麟优选",
@@ -265,7 +263,7 @@
       "lines_used": 30,
       "note": "全国源补充；12 条无地区标注已剔除；另 30 条无地区但带运营商实测，收进三网专区",
       "cadence": "约 10 分钟",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "CM 优选",
@@ -275,7 +273,7 @@
       "lines_used": 32,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "CM 优选 2",
@@ -285,7 +283,7 @@
       "lines_used": 14,
       "note": "全国源补充；2 条非法/内网行已剔除；1 条无地区标注已剔除；另 14 条无地区但带运营商实测，收进三网专区；源文件另混有网页代码，相关行已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "辣椒优选",
@@ -295,7 +293,7 @@
       "lines_used": 129,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "洛璃优选",
@@ -305,17 +303,17 @@
       "lines_used": 31,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "Mia 优选",
       "url": "https://bestcf.tools12345.com/xinyitang3/ipv4.txt",
       "ok": true,
-      "lines_in": 16,
-      "lines_used": 14,
+      "lines_in": 15,
+      "lines_used": 13,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "天诚优选",
@@ -325,7 +323,7 @@
       "lines_used": 70,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "一天三次",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "天诚优选 2",
@@ -335,7 +333,7 @@
       "lines_used": 66,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "一天三次",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "vvHan 优选",
@@ -345,7 +343,7 @@
       "lines_used": 30,
       "note": "全国源补充；2 条无地区标注已剔除；另 30 条无地区但带运营商实测，收进三网专区",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "NiREvil 优选",
@@ -355,7 +353,7 @@
       "lines_used": 35,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "S5 公益",
@@ -365,17 +363,17 @@
       "lines_used": 116,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "一天三次",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "Joname 优选",
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt",
       "ok": true,
-      "lines_in": 99,
-      "lines_used": 98,
+      "lines_in": 98,
+      "lines_used": 97,
       "note": "全国源补充",
       "cadence": "约 4 小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "辣子鸡优选",
@@ -385,7 +383,7 @@
       "lines_used": 50,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "Kristi 优选",
@@ -395,7 +393,7 @@
       "lines_used": 35,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "MJZ 优选",
@@ -405,7 +403,7 @@
       "lines_used": 12,
       "note": "全国源补充",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "love-ztm 优选",
@@ -415,17 +413,17 @@
       "lines_used": 3,
       "note": "全国源补充",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "yuanxiawan 优选",
       "url": "https://raw.githubusercontent.com/yuanxiawan/cfipv4db/refs/heads/main/cfip.txt",
       "ok": true,
       "lines_in": 15,
-      "lines_used": 6,
+      "lines_used": 4,
       "note": "全国源补充；源格式已变化，本站以「兼容扫描」兼容解析自动适配",
       "cadence": "每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "ahang39 优选",
@@ -435,7 +433,7 @@
       "lines_used": 10,
       "note": "全国源补充",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "Lancelot 扫描",
@@ -445,7 +443,7 @@
       "lines_used": 100,
       "note": "全国源补充",
       "cadence": "约 6 小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "luckyops 测速",
@@ -455,7 +453,7 @@
       "lines_used": 0,
       "note": "源格式无法识别（可能改版），本轮未收录，已自动尝试 Base64 / 分享链接 / 兼容扫描",
       "cadence": "每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "CFYes IPv6",
@@ -465,28 +463,28 @@
       "lines_used": 15,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "vvHan IPv6",
       "url": "https://bestcf.tools12345.com/vvhan/ipv6.txt",
       "ok": true,
-      "lines_in": 12,
-      "lines_used": 10,
+      "lines_in": 11,
+      "lines_used": 9,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "微测 IPv6",
       "url": "https://www.wetest.vip/page/cloudflare/address_v6.html",
       "ok": false,
-      "fallback_streak": 4,
+      "fallback_streak": 5,
       "lines_in": 0,
       "lines_used": 20,
       "note": "IPv6 源，源不带地区标注；本轮抓取失败/为空，已沿用上轮数据",
       "cadence": "半小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "NiREvil IPv6",
@@ -496,27 +494,27 @@
       "lines_used": 5,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "Joname IPv6",
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv6.txt",
       "ok": true,
-      "lines_in": 42,
-      "lines_used": 41,
+      "lines_in": 34,
+      "lines_used": 33,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "约 4 小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "MingYu IPv6",
       "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt",
       "ok": true,
-      "lines_in": 4,
+      "lines_in": 2,
       "lines_used": 0,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "每小时更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（svip-s）",
@@ -526,7 +524,7 @@
       "lines_used": 36,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "整点更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（BestCF 全量）",
@@ -536,7 +534,7 @@
       "lines_used": 78,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（BestCF 亚洲）",
@@ -546,7 +544,7 @@
       "lines_used": 83,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（cf-nodes）",
@@ -556,7 +554,7 @@
       "lines_used": 60,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 仓库维护",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（cmliu 官方）",
@@ -566,7 +564,7 @@
       "lines_used": 426,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 投稿合并",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（BestCF 高访问量）",
@@ -576,7 +574,7 @@
       "lines_used": 305,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（甬哥）",
@@ -586,7 +584,7 @@
       "lines_used": 13,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（秋名山）",
@@ -596,7 +594,7 @@
       "lines_used": 7,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（Senflare）",
@@ -606,7 +604,7 @@
       "lines_used": 4,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "优选域名（IRCF）",
@@ -616,7 +614,7 @@
       "lines_used": 30,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · CM打包",
@@ -626,7 +624,7 @@
       "lines_used": 6837,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每日 08:00",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · IPDB优选",
@@ -636,7 +634,7 @@
       "lines_used": 119,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每小时",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · 天诚实测",
@@ -646,47 +644,47 @@
       "lines_used": 66,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每日 5 次",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · NiREvil每日池",
       "url": "https://raw.githubusercontent.com/arynsr/proxyip-daily/main/proxy-ips.txt",
       "ok": true,
-      "lines_in": 2579,
-      "lines_used": 2577,
+      "lines_in": 2576,
+      "lines_used": 2574,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · 万物社区",
       "url": "https://raw.githubusercontent.com/wanwushequ/ProxyIP/main/CA.txt",
       "ok": true,
-      "lines_in": 388,
-      "lines_used": 388,
+      "lines_in": 369,
+      "lines_used": 369,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "约每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · CB验证",
       "url": "https://raw.githubusercontent.com/CB-X2-Jun/cf-proxyip-lists/main/public/proxyips.json",
       "ok": true,
-      "lines_in": 1237,
-      "lines_used": 74,
+      "lines_in": 1276,
+      "lines_used": 76,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "约每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · 千启聚合",
       "url": "https://raw.githubusercontent.com/qianqikang900-lang/proxyip/main/proxyip.txt",
       "ok": true,
-      "lines_in": 1283,
-      "lines_used": 1278,
+      "lines_in": 1356,
+      "lines_used": 1352,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · RX扫描",
@@ -696,27 +694,27 @@
       "lines_used": 347,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每周更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · LeilaoMi",
       "url": "https://raw.githubusercontent.com/LeilaoMi/cf-proxyip-us/main/docs/all.txt",
       "ok": true,
-      "lines_in": 115,
-      "lines_used": 115,
+      "lines_in": 112,
+      "lines_used": 112,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "约每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · Emilia验证",
       "url": "https://raw.githubusercontent.com/papapapapdelesia/Emilia/main/Data/alive.txt",
       "ok": true,
-      "lines_in": 3020,
-      "lines_used": 2951,
+      "lines_in": 3055,
+      "lines_used": 2987,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每 6 小时",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · Farel扫描",
@@ -726,7 +724,7 @@
       "lines_used": 1071,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每 12 小时",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · 美国家宽",
@@ -736,7 +734,7 @@
       "lines_used": 60,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每 4 小时",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · Wwuyi",
@@ -746,7 +744,7 @@
       "lines_used": 289,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "约每日更新",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "中转IP · IPDB全量",
@@ -756,7 +754,7 @@
       "lines_used": 723,
       "note": "中转IP源（非 CF 官方段，第三方中转服务器）",
       "cadence": "每小时",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     },
     {
       "name": "WARP优选（BestCF）",
@@ -766,7 +764,7 @@
       "lines_used": 12,
       "note": "WARP 官方接入端点（BestCF 整理两份文件合并）",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "16:02"
+      "fetched_at": "22:17"
     }
   ],
   "fallback_sources": [
